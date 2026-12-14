@@ -930,7 +930,7 @@ class Project extends HXProject
 
     // Turns the debug display off if you are on a non debug mobile build
     // Desktop (Native and Web) always has it | Used for mobile debugging purposes
-    FEATURE_DEBUG_DISPLAY.apply(this, !isMobile() || FEATURE_DEBUG_FUNCTIONS.isEnabled(this));
+    FEATURE_DEBUG_DISPLAY.apply(this, !isWeb() || FEATURE_DEBUG_FUNCTIONS.isEnabled(this));
 
     renderFlagsTable();
   }

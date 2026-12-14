@@ -515,6 +515,9 @@ class PauseSubState extends MusicBeatSubState
     metadataPractice.scrollFactor.set(0, 0);
     metadata.add(metadataPractice);
 
+  //  metadataBotplay = new FlxText(20, metadataBotplay.y + 32, camera.width - Math.max(40, //funkin.ui.FullScreenScaleMode.gameNotchSize.x), 'BOTPLAY MODE');
+  //  metadataBotplay
+
     // Right side
     offsetText = new FlxText(20, metadataSong.y - 12, (camera.width + 10) - Math.max(40, funkin.ui.FullScreenScaleMode.gameNotchSize.x),
       'Global Offset: ${Preferences.globalOffset ?? 0}ms');

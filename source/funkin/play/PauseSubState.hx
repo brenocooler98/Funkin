@@ -66,6 +66,11 @@ class PauseSubState extends MusicBeatSubState
       callback: switchMode.bind(_, Difficulty)
     },
     {
+      text: 'Botplay Mode',
+      callback: botplayMode,
+      filter: () -> !(PlayState.instance?.isBotplayMode ?? false)
+    },
+    {
       text: 'Enable Practice Mode',
       callback: enablePracticeMode,
       filter: () -> !(PlayState.instance?.isPracticeMode ?? false)

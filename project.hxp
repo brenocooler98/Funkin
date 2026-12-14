@@ -48,12 +48,12 @@ class Project extends HXProject
   /**
    * The game's name on mobile. Used as the title for the game on the home screen.
    */
-  static final TITLE_MOBILE:String = "FNF";
+  static final TITLE_MOBILE:String = "FNF: Test";
 
   /**
    * A package name used for identifying the app on various app stores.
    */
-  static final PACKAGE_NAME:String = "me.funkin.fnf";
+  static final PACKAGE_NAME:String = "me.funkin.fnftest";
 
   /**
    * The name of the generated executable file.
@@ -921,7 +921,7 @@ class Project extends HXProject
     // The coveted ghost tapping feature.
     // Essential on mobile but delayed on desktop.
     // Please send targeted harassment to PhantomArcade about this.
-    FEATURE_GHOST_TAPPING.apply(this, isMobile());
+    FEATURE_GHOST_TAPPING.apply(this, false);
 
     // Enable ASTC Compressed textures for mobile.
     // Since mobile is pretty memory safe (I'm looking at you Apple...) we need them BADLY to have the game run properly.

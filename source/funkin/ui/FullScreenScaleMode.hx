@@ -109,7 +109,7 @@ class FullScreenScaleMode extends flixel.system.scaleModes.BaseScaleMode
    *
    * @param enable Whether fullscreen scaling should be enabled by default.
    */
-  public function new(enable:Bool = true):Void
+  public function new(enable:Bool = false):Void
   {
     super();
 

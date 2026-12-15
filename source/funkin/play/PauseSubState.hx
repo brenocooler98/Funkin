@@ -227,6 +227,11 @@ class PauseSubState extends MusicBeatSubState
   var metadataDeaths:FlxText;
 
   /**
+   * Aqui onde está o texto do Botplay Guloso.
+  */
+  var metadataBotplay:FlxText;
+
+  /**
    * A text object which displays the current song's artist.
    * Fades to the charter after a period before fading back.
    */
@@ -520,8 +525,11 @@ class PauseSubState extends MusicBeatSubState
     metadataPractice.scrollFactor.set(0, 0);
     metadata.add(metadataPractice);
 
-  //  metadataBotplay = new FlxText(20, metadataBotplay.y + 32, camera.width - Math.max(40, //funkin.ui.FullScreenScaleMode.gameNotchSize.x), 'BOTPLAY MODE');
-  //  metadataBotplay
+    metadataBotplay = new FlxText(20, metadataBotplay.y + 32, camera.width - Math.max(40, funkin.ui.FullScreenScaleMode.gameNotchSize.x), 'BOTPLAY MODE');
+    metadataBotplay.setFormat(Paths.font('vcr.tff'), 32, FlxColor.YELLOW, FlxTextAlign.LEFT);
+    metadataBotplay.visible = PlayState.instance?.isBotplayMode ?? false;
+    metadataBotplay.scrollFactor.set(0, 0);
+    metadata.add(metadataBotplay);
 
     // Right side
     offsetText = new FlxText(20, metadataSong.y - 12, (camera.width + 10) - Math.max(40, funkin.ui.FullScreenScaleMode.gameNotchSize.x),

@@ -30,6 +30,7 @@ class Controls extends FlxActionSet
   var _back:FunkinAction = new FunkinAction(Action.BACK);
   var _pause:FunkinAction = new FunkinAction(Action.PAUSE);
   var _reset:FunkinAction = new FunkinAction(Action.RESET);
+  var _botplay:FunkinAction = new FunkinAction(Action.BOTPLAY);
   #if FEATURE_SCREENSHOTS
   var _window_screenshot:FunkinAction = new FunkinAction(Action.WINDOW_SCREENSHOT);
   #end
